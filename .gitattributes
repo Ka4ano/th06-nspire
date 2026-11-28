@@ -1,0 +1,14 @@
+﻿* text=auto eol=lf
+
+*.tns       binary
+*.DAT.tns   binary
+*.png       binary
+*.jpg       binary
+*.ppm       binary
+*.dmp       binary
+*.h         text eol=lf
+*.cpp       text eol=lf
+*.hpp       text eol=lf
+*.py        text eol=lf
+*.md        text eol=lf
+*.sh        text eol=lf

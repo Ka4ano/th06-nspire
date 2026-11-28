@@ -1,0 +1,49 @@
+# build outputs
+.build/
+build/
+*.o
+*.obj
+*.elf
+*.zehn
+
+# binaries
+sim
+sim.exe
+/tools/sim*
+
+# runtime logs & dumps
+nsp_log.txt
+sim_log.txt
+asclog.txt
+diag_log.txt
+refmsg.txt
+*.ppm
+*.dmp
+Crash/
+shots/
+frames/
+
+# game data — you supply your own copy; nothing here is redistributable
+game/
+assets/
+*.DAT
+*.DAT.tns
+*.wav
+*.mid
+*.ogg
+*.mp3
+
+# fonts — generated locally from a font you have the right to use
+tns/v24_font/font_data.h
+*.ttf
+*.otf
+*.ttc
+*.bdf
+*.zip
+
+# editor / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
