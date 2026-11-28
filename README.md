@@ -25,12 +25,6 @@ and the 320×240 software rasterizer that draws every pixel on a 132 MHz ARM9 ar
   </tr>
 </table>
 
-## State
-
-v0.1 boots, plays the intro, the title screen, the menus, and stage 1. The in-stage frame rate is in the single
-digits; menus are much faster. Audio is stubbed out. Stage 2–6, Extra, replays, and saving are untested, and the
-result screen has a known heap corruption. The full list is in [status](docs/status.md).
-
 ## Documentation
 
 | Document | Contents |
