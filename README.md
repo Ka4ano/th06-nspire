@@ -56,13 +56,22 @@ release/    the v0.1 binary
 
 ## License
 
-[CC0-1.0](LICENSE), the same as the th06 lineage. No game data, fonts, or audio are included; you need your own
-copy of the game. *東方紅魔郷* and its characters belong to Team Shanghai Alice / ZUN.
+The code and documentation in this repository are released under [CC0-1.0](LICENSE): the platform layer, the
+rasterizer, the host simulator, the tools, and the docs. The game-logic files in `src/` are modified copies of
+[th06](https://github.com/happyhavoc/th06) and [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2), both CC0-1.0.
+
+The licence covers code only. Game archives, fonts, and audio are **not** distributed here and are not covered by
+it — you supply the game data from your own copy. The v0.1 binary embeds a 12×12 bitmap generated from
+Fusion Pixel Font 12px, which is OFL-1.1 (`docs/third-party/OFL-fusion-pixel.txt`).
+
+*東方紅魔郷 ～ the Embodiment of Scarlet Devil* and its characters are © Team Shanghai Alice / ZUN. This is an
+unofficial fan project, not affiliated with or endorsed by them, Texas Instruments, or the Ndless team.
+Per-component breakdown: [licensing](docs/licensing.md).
 
 ## Acknowledgements
 
-- [th06](https://github.com/happyhavoc/th06) — the reverse-engineered source
-- [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2) — the SDL2 branch that provided the game-side tree (CC0, archived)
-- [Ndless](https://github.com/ndless-nspire/Ndless) — the TI-Nspire native-code loader and SDK
-- [nKaruga](https://github.com/Exolete/nKaruga) — an earlier Nspire game that showed what the hardware tolerates
-- [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) — the 12 px font used for the bitmap in the v0.1 binary (OFL-1.1)
+- [th06](https://github.com/happyhavoc/th06)
+- [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2)
+- [Ndless](https://github.com/ndless-nspire/Ndless)
+- [nKaruga](https://github.com/Exolete/nKaruga)
+- [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font)

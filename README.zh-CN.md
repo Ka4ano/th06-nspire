@@ -55,13 +55,22 @@ release/    v0.1 二进制
 
 ## 许可
 
-[CC0-1.0](LICENSE)，与 th06 一脉相同。仓库不含游戏数据、字体与音频，需自备游戏本体。
-*東方紅魔郷* 及其角色版权属于上海アリス幻樂団 / ZUN。
+本仓库的代码与文档以 [CC0-1.0](LICENSE) 发布：平台层、光栅器、宿主模拟器、工具与文档均在此列。
+`src/` 中的游戏逻辑派生自 [th06](https://github.com/happyhavoc/th06) 与
+[th06-sdl2](https://github.com/CNTianQi233/th06-sdl2)，两者同为 CC0-1.0。
+
+该许可只覆盖代码。游戏数据档案、字体与音频**不**在仓库内分发，也不在 CC0 的授权范围内，需自备正版游戏。
+v0.1 二进制内嵌一份由 Fusion Pixel Font 12px 生成的 12×12 点阵，字体许可为 OFL-1.1
+（`docs/third-party/OFL-fusion-pixel.txt`）。
+
+*東方紅魔郷 ～ the Embodiment of Scarlet Devil* 及其角色版权属于上海アリス幻樂団 / ZUN。
+本项目为非官方同人作品，与上海アリス幻樂団、ZUN、Texas Instruments、Ndless 团队无关联、未获其背书。
+逐项划分见[许可说明](docs/licensing.md)。
 
 ## 致谢
 
-- [th06](https://github.com/happyhavoc/th06) —— 逆向工程源码
-- [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2) —— 提供游戏侧代码树的 SDL2 分支（CC0，已归档）
-- [Ndless](https://github.com/ndless-nspire/Ndless) —— TI-Nspire 原生代码加载器与 SDK
-- [nKaruga](https://github.com/Exolete/nKaruga) —— 早期 Nspire 游戏，验证了硬件承受力
-- [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) —— v0.1 二进制内嵌点阵所用 12 px 字体（OFL-1.1）
+- [th06](https://github.com/happyhavoc/th06)
+- [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2)
+- [Ndless](https://github.com/ndless-nspire/Ndless)
+- [nKaruga](https://github.com/Exolete/nKaruga)
+- [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font)
