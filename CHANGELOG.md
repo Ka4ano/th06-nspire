@@ -53,6 +53,11 @@
 * 记分板仍有 3 处可见差异（面板底纹透出、`東方/魔鄉` logo 过亮、部分标签偏亮）。
 * stage 2–6、Extra、Replay、存档未实测。
 
+### 文档
+
+- `README.md` 只保留简介与文档索引；安装步骤见 `docs/quickstart.md`，构建/资源/字表见
+  `docs/building.md`，与上游的关系见 `docs/upstream.md`。
+
 ### 仓库内容
 
 * 不含任何游戏数据：`.DAT` 档案由使用者从自己的副本预处理得到（`tools/prep_assets.py`）。

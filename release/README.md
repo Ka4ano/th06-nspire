@@ -29,7 +29,7 @@
 
 2. 在计算器上运行 `ntouhou.tns`。
 
-按键见 [../README.md](../README.md)。
+按键见 [../docs/quickstart.md](../docs/quickstart.md)。
 
 ## 性能（v0.1 的实际状态）
 
