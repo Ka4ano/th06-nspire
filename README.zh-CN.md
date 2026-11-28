@@ -1,6 +1,6 @@
 # nth06
 
-[![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg?logo=gnu&logoColor=white)](LICENSE)
 [![Platform: TI-Nspire + Ndless](https://img.shields.io/badge/platform-TI--Nspire%20%2B%20Ndless-blue.svg)](docs/building.md)
 [![Status: v0.1](https://img.shields.io/badge/status-v0.1-orange.svg)](docs/status.md)
 
@@ -55,12 +55,13 @@ release/    v0.1 二进制
 
 ## 许可
 
-本仓库的代码与文档以 [CC0-1.0](LICENSE) 发布：平台层、光栅器、宿主模拟器、工具与文档均在此列。
-`src/` 中的游戏逻辑派生自 [th06](https://github.com/happyhavoc/th06) 与
-[th06-sdl2](https://github.com/CNTianQi233/th06-sdl2)，两者同为 CC0-1.0。
+本仓库整体以 [GPL-3.0](LICENSE) 发布：平台层、光栅器、宿主模拟器、工具与文档均在此列。
+`src/` 中的游戏逻辑改写自 [th06](https://github.com/happyhavoc/th06) 与
+[th06-sdl2](https://github.com/CNTianQi233/th06-sdl2)，两者上游为 CC0-1.0、不作任何保留，
+因此把这份混合代码按 GPL-3.0 发布是允许的；上游仍可按 CC0 使用。
 
-该许可只覆盖代码。游戏数据档案、字体与音频**不**在仓库内分发，也不在 CC0 的授权范围内，需自备正版游戏。
-v0.1 二进制内嵌一份由 Fusion Pixel Font 12px 生成的 12×12 点阵，字体许可为 OFL-1.1
+该许可只覆盖代码。游戏数据档案、字体与音频**不**在仓库内分发，也不在本项目的授权范围内，需自备正版游戏。
+v0.1 二进制内嵌一份由 Fusion Pixel Font 12px 生成的 12×12 点阵，仍受 OFL-1.1 约束
 （`docs/third-party/OFL-fusion-pixel.txt`）。
 
 *東方紅魔郷 ～ the Embodiment of Scarlet Devil* 及其角色版权属于上海アリス幻樂団 / ZUN。

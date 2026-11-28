@@ -1,6 +1,6 @@
 # nth06
 
-[![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg?logo=gnu&logoColor=white)](LICENSE)
 [![Platform: TI-Nspire + Ndless](https://img.shields.io/badge/platform-TI--Nspire%20%2B%20Ndless-blue.svg)](docs/building.md)
 [![Status: v0.1](https://img.shields.io/badge/status-v0.1-orange.svg)](docs/status.md)
 
@@ -56,16 +56,17 @@ release/    the v0.1 binary
 
 ## License
 
-The code and documentation in this repository are released under [CC0-1.0](LICENSE): the platform layer, the
-rasterizer, the host simulator, the tools, and the docs. The game-logic files in `src/` are modified copies of
-[th06](https://github.com/happyhavoc/th06) and [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2), both CC0-1.0.
+[GPL-3.0](LICENSE) covers everything in this repository: the platform layer, the rasterizer, the host simulator,
+the tools, and the docs. The game-logic files in `src/` are modified from
+[th06](https://github.com/happyhavoc/th06) and [th06-sdl2](https://github.com/CNTianQi233/th06-sdl2); both upstreams
+are CC0-1.0, so publishing the combined tree under GPL-3.0 is permitted.
 
 The licence covers code only. Game archives, fonts, and audio are **not** distributed here and are not covered by
-it — you supply the game data from your own copy. The v0.1 binary embeds a 12×12 bitmap generated from
-Fusion Pixel Font 12px, which is OFL-1.1 (`docs/third-party/OFL-fusion-pixel.txt`).
+it - you supply the game data from your own copy. The v0.1 binary embeds a 12x12 bitmap generated from
+Fusion Pixel Font 12px, which stays under OFL-1.1 (`docs/third-party/OFL-fusion-pixel.txt`).
 
-*東方紅魔郷 ～ the Embodiment of Scarlet Devil* and its characters are © Team Shanghai Alice / ZUN. This is an
-unofficial fan project, not affiliated with or endorsed by them, Texas Instruments, or the Ndless team.
+*東方紅魔郷 ～ the Embodiment of Scarlet Devil* and its characters are (c) Team Shanghai Alice / ZUN.
+This is an unofficial fan project, not affiliated with or endorsed by them, Texas Instruments, or the Ndless team.
 Per-component breakdown: [licensing](docs/licensing.md).
 
 ## Acknowledgements

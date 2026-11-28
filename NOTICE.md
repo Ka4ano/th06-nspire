@@ -2,8 +2,11 @@
 
 ## 本仓库的代码
 
-以 **CC0 1.0 Universal**（公有领域贡献）发布，见 [LICENSE](LICENSE)。
-你可以任意使用、修改、再分发，无需署名。
+以 **GPL-3.0**（GNU General Public License v3.0）发布，全文见 [LICENSE](LICENSE)。
+你可以自由使用、修改、再分发；分发修改版或二进制时，需按同一许可提供对应源码。
+
+`src/` 的游戏逻辑改写自 CC0-1.0 的上游（见下表）；CC0 不作任何保留，
+因此把整个代码库按 GPL-3.0 发布是允许的。
 
 ## 上游
 
@@ -50,7 +53,8 @@ python tns/tools/genfont.py --font /path/to/font.ttf
 
 ## 第三方代码
 
-`src/thirdparty/` 下是 Shift-JIS / GBK 码表转换（源自上游）。`include/` 下是
+`src/thirdparty/` 下是 Shift-JIS / GBK 码表转换，其中 `sjis_conv_table.h` 的转换表出自
+<https://stackoverflow.com/questions/33165171/>，按原样附带；其余来自上游。`include/` 下是
 为了脱离 SDL2 而手写的兼容头，只声明本移植实际用到的符号，不包含 SDL2 的实现。
 
 ## 商标
