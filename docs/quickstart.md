@@ -9,7 +9,7 @@
 
 ## 2. 取二进制
 
-从 [Releases](https://github.com/Ka4ano/nth06/releases) 下载 `ntouhou.tns`。仓库里
+从 [Releases](https://github.com/Ka4ano/th06-nspire/releases) 下载 `ntouhou.tns`。仓库里
 `release/ntouhou.tns` 是同一份文件，校验值见 `release/SHA256SUMS.txt`。
 
 ## 3. 从自己的游戏数据生成资源档案
